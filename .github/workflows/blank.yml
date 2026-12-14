@@ -437,4 +437,3 @@ jobs:
         with:
           name: MyTunnel-apk
           path: app/build/outputs/apk/debug/app-debug.apk
-concurrency:
